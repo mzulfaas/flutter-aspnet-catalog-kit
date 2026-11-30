@@ -5,6 +5,12 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Tests](https://img.shields.io/badge/Tests-10%2F10%20Passing-brightgreen.svg)]()
 
+<p align="center">
+  <img src="docs/demo.gif" alt="Flutter Mobile Client Walkthrough Demo" width="360" style="border-radius: 16px; box-shadow: 0 8px 30px rgba(0,0,0,0.12);" />
+  <br />
+  <em>Live 35-second walkthrough: Catalog browsing, search & category filtering, cart state management, and express checkout.</em>
+</p>
+
 A clean, production-grade reference architecture combining an idiomatic **Flutter (Material 3)** cross-platform mobile application with a high-performance **C# ASP.NET Core REST API** and SQLite / Entity Framework Core persistence.
 
 Built for freelancers, agencies, and engineering teams needing a reliable, responsive, and test-covered baseline for mobile shopping, product catalogs, and order management.
