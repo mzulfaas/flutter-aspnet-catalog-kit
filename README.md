@@ -162,3 +162,11 @@ If you are applying for Flutter or .NET mobile/backend roles on Upwork, Freelanc
 
 ## 📄 License
 MIT License. Free for commercial and personal usage. Built by [Muhamad Zulfa](https://github.com/mzulfaas).
+
+---
+
+## 📦 Commercial Bundle & Book
+
+* **Ready-to-Deploy Commercial Package:** [All Commercial Kits & Boilerplates on Gumroad](https://mzulfaas.gumroad.com)
+* **Book on Amazon Kindle:** [Production Web Scraping & Resilient Data Pipelines ($9.99)](https://www.amazon.com/dp/B0HSQJFPGZ)
+* **More Tools & Datasets:** [mzulfaas.gumroad.com](https://mzulfaas.gumroad.com)
