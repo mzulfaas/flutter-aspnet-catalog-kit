@@ -168,5 +168,6 @@ MIT License. Free for commercial and personal usage. Built by [Muhamad Zulfa](ht
 ## 📦 Commercial Bundle & Book
 
 * **Ready-to-Deploy Commercial Package:** [All Commercial Kits & Boilerplates on Gumroad](https://mzulfaas.gumroad.com)
+* **Flutter Interview Book on Amazon:** [The Flutter & Mobile Systems Interview Playbook (2027 Edition) ($9.99)](https://www.amazon.com/dp/B0HV54CB8S)
 * **Book on Amazon Kindle:** [Production Web Scraping & Resilient Data Pipelines ($9.99)](https://www.amazon.com/dp/B0HSQJFPGZ)
 * **More Tools & Datasets:** [mzulfaas.gumroad.com](https://mzulfaas.gumroad.com)
